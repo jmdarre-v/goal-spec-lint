@@ -1,0 +1,22 @@
+{
+  "project": "example",
+  "specs_folder": "specs",
+  "required_sections": [
+    "## Purpose",
+    "## Constraints",
+    "## Do",
+    "## Silence map",
+    "## Decisions not from the owner",
+    "## Tests",
+    "## Out of scope"
+  ],
+  "header_must_contain": ["Owner:", "SHA-256"],
+  "allowed_test_widths": ["375", "1440"],
+  "width_reason_words": ["because"],
+  "warn_words": {
+    "later": "deferral: build it now or list it as out of scope with the owner's reason",
+    "optional": "deferral",
+    "TODO": "unfinished item"
+  },
+  "goal_line": "/goal Implement {path} exactly (sha256 {sha}). Read it in full before acting."
+}
